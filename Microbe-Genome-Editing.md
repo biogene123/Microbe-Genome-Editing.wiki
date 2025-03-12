@@ -1,0 +1,2 @@
+This system allows for [gene knockout](https://www.creative-biogene.com/services/microbe-genome-editing-service), site-directed mutation, and gene knock-in, enabling high precision in modifying microbial genomes. CRISPR technology is known for its simplicity, specificity, and low cytotoxicity, making it ideal for a wide variety of microorganisms, including both Gram-negative and Gram-positive bacteria, as well as yeasts.
+
